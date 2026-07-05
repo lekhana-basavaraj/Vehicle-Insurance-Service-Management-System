@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<title>Responsive Registration Form</title>
+	<meta name="viewport" content="width=device-width,
+	initial-scale=1.0"/>
+	<style>
+		{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+
+body{
+	display: flex;
+	height: 50vh;
+	justify-content: center;
+	align-items: center;
+	background-image:url("https://static.babcock.edu.ng/assets/main/img/SAT/SAT_3pvME010703.png");
+	background-size: cover;
+}
+
+.container{
+	width: 100%;
+	max-width: 650px;
+	background: rgba(0, 0, 0, 0.5);
+	padding: 28px;
+	margin: 0 28px;
+	border-radius: 30px;
+	box-shadow: insert -2px 2px 2px white;
+}
+
+.form-title{
+	font-size: 26px;
+	font-weight: 600;
+	text-align: center;
+	padding-bottom: 6px;
+	color: white;
+	text-shadow: 2px 2px 2px black;
+	border-bottom: solid 1px white;
+}
+
+.main-user-info{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	padding: 20px 0;
+}
+
+.user-input-box:nth-child(3n){
+	justify-content: end;
+}
+
+.user-input-box{
+	display: flex;
+	flex-wrap: wrap;
+	width: 50%;
+	padding-bottom: 35px;
+}
+
+.user-input-box label{
+	width: 100%;
+	color: white;
+	font-size: 20px;
+	font-weight: 400;
+	margin: 10px 0;
+}
+
+.user-input-box input{
+	height: 40px;
+	width: 95%;
+	border-radius: 7px;
+	outline: none;
+	border: 1px solid grey;
+	padding: 0 10px;
+}
+
+.form-submit-btn input{
+	display: block;
+	width: 100%;
+	margin-top: 10px;
+	font-size: 20px;
+	padding: 10px;
+	border: none;
+	border-radius: 3px;
+	color: rgb(209,209,209);
+	background: rgba(63, 114, 76, 0.7);
+}
+
+.form-submit-btn input:hover{
+	background: rgba(56, 204, 93, 0.7);
+	color: rgb(225, 255, 255);
+}
+
+@media(max-width: 600px){
+	.container{
+		min-width: 280px;
+	}
+
+	.user-input-box{
+		margin-bottom: 12px;
+		width: 100%;
+	}
+
+	.user-input-box{
+		justify-content: space-between;
+	}
+
+	.main-user-info{
+		max-height: 380px;
+		overflow: auto;
+	}
+
+	.main-user-info::-webkit-scrollbar{
+		width: 0;
+	}
+}
+	</style>
+</head>
+<body>
+	<div class="container">
+		<h1 class="form-title">REGISTRATION</h1>
+		<form action="reg.php" method="post">
+			<div class="main-user-info">
+				<div class="user-input-box">
+					<label for="Registration No">REGISTRATION NUMBER</label>
+					<input type="text" id="reg_num" name="reg_num"
+					placeholder="Enter Registration Number"/>
+				</div>
+				<div class="user-input-box">
+					<label for="Registration Date">REGISTRATION DATE</label>
+					<input type="date" id="reg_date" name="reg_date"
+					placeholder="Enter Registration Date"/>
+				</div>
+				<div class="user-input-box">
+					<label for="make">MAKE</label>
+					<input type="text" id="make" name="make"
+					placeholder="Text"/>
+				</div>
+				<div class="user-input-box">
+					<label for="variant">VARIANT</label>
+					<input type="text" id="variant" name="variant"
+					placeholder="Enter Variant"/>
+				</div>
+				<div class="user-input-box">
+					<label for="model">MODEL</label>
+					<input type="text" id="model" name="model"
+					placeholder="Enter Model"/>
+				</div>
+				<div class="user-input-box">
+					<label for="type">TYPE</label>
+					<select id="type" name="type">
+            <option value="1">type 1</option>
+            <option value="2" selected>type 2</option>
+            <option value="3">type 3</option>
+        </select>
+				</div>
+				<div class="user-input-box">
+					<label for="manufactureyear">MANUFACTURE YEAR</label>
+					<input type="text" id="year" name="year"
+					placeholder="Enter Year"/>
+				</div>
+				<div class="user-input-box">
+					<label for="
+					insurancecompanyname">INSURANCE COMPANY NAME</label>
+					<input type="text" id="insurancecompanyname" name="insurancecompanyname"
+					placeholder="Enter Insurance Company Name"/>
+				</div>
+				<div class="user-input-box">
+					<label for="insuranceExpiryDate">INSURANCE EXPIRY DATE</label>
+					<input type="date" id="date" name="date"
+					placeholder="Enter Expiry Date"/>
+				</div>
+				<div class="user-input-box">
+					<label for="financerName">FINANCER NAME</label>
+					<input type="text" id="financername" name="financername"
+					placeholder="Enter Financer Name"/>
+				</div>
+				<div class="user-input-box">
+					<label for="claime">CLAIME</label>
+					<select id="claime" name="claime" placeholder="Dropdown">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+        </select>
+				</div>
+				<div class="user-input-box">
+					<label for="idv">IDV</label>
+					<input type="number" id="idv" name="idv"
+					placeholder="Enter IDV Number"/>
+				</div>
+				<div class="user-input-box">
+					<label for="ncb">NCB</label>
+					<input type="ncb" id="ncb" name="ncb"
+					placeholder="Enter NCB Percentage"/>
+				</div>
+				<div class="user-input-box">
+					<label for="ownerName">OWNER NAME</label>
+					<input type="text" id="ownername" name="ownername"
+					placeholder="Enter Owner Name"/>
+				</div>
+				<div class="user-input-box">
+					<label for="phoneno">PHONE NUMBER</label>
+					<input type="number" name="Telephone"/>
+				</div>
+				<div class="user-input-box">
+					<label for="callback">CALL BACK</label>
+					<input type="date" id="callback" name="callback"
+					placeholder="Enter Call Back Date"/>
+				</div>
+				<div class="user-input-box">
+					<label for="remarks1">REMARKS 1</label>
+					<input type="text" id="remarks1" name="remarks1"
+					placeholder="Enter the text"/>
+				</div>
+				<div class="user-input-box">
+					<label for="remarks2">REMARKS 2</label>
+					<input type="text" id="remarks2" name="remarks2"
+					placeholder="Enter the text"/>
+				</div>
+			</div>
+				<div class="form-submit-btn">
+					<input type="submit" value="Register">
+					<a href="user.html"></a>
+			    </div>
+		</form>
+	</div>
+</body>
+</html>
